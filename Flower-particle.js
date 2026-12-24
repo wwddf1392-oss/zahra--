@@ -16,7 +16,7 @@ const settings = {
 };
 
 const heart = new NextParticle({
-  renderer: "webgl",
+  renderer: "default",
   image: document.querySelector("#valentines"),
   width: window.innerWidth,
   height: window.innerHeight,
